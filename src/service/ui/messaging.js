@@ -389,9 +389,7 @@ const Conversation = GObject.registerClass({
                 continue;
 
             for (const contactNumber of contact.numbers) {
-                const cnumber = contactNumber.value.toPhoneNumber();
-
-                if (cnumber && (number.endsWith(cnumber) || cnumber.endsWith(number))) {
+                if (number.equalsPhoneNumber(contactNumber.value)) {
                     number = contactNumber.value;
                     break;
                 }
@@ -1077,7 +1075,7 @@ export const Window = GObject.registerClass({
     }
 
     /**
-     * Find the thread row for @contacts
+     * Find the thread row for {@link contacts}
      *
      * @param {object[]} contacts - A contact group
      * @returns {ConversationSummary|null} The thread row or %null
@@ -1147,20 +1145,15 @@ export const Window = GObject.registerClass({
     }
 
     _includesAddress(addresses, addressObj) {
-        const number = addressObj.address.toPhoneNumber();
-
         for (const haystackObj of addresses) {
-            const tnumber = haystackObj.address.toPhoneNumber();
-
-            if (number.endsWith(tnumber) || tnumber.endsWith(number))
+            if (addressObj.address.equalsPhoneNumber(haystackObj.address))
                 return true;
         }
-
         return false;
     }
 
     /**
-     * Try and find an existing conversation widget for @message.
+     * Try and find an existing conversation widget for {@link message}.
      *
      * @param {object} message - A message object
      * @returns {Conversation|null} A conversation widget or %null
@@ -1202,8 +1195,8 @@ export const Window = GObject.registerClass({
     }
 
     /**
-     * Set the contents of the message entry. If @pending is %false set the
-     * message of the currently selected conversation, otherwise mark the
+     * Set the contents of the message entry. If {@link pending} is %false set
+     * the message of the currently selected conversation, otherwise mark the
      * message to be set for the next selected conversation.
      *
      * @param {string} message - The message to place in the entry

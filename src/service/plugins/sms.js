@@ -493,20 +493,15 @@ const SMSPlugin = GObject.registerClass({
     }
 
     _threadHasAddress(thread, addressObj) {
-        const number = addressObj.address.toPhoneNumber();
-
         for (const taddressObj of thread[0].addresses) {
-            const tnumber = taddressObj.address.toPhoneNumber();
-
-            if (number.endsWith(tnumber) || tnumber.endsWith(number))
+            if (addressObj.address?.equalsPhoneNumber(taddressObj.address))
                 return true;
         }
-
         return false;
     }
 
     /**
-     * Try to find a thread_id in @smsPlugin for @addresses.
+     * Try to find a thread_id in for {@link addresses}.
      *
      * @param {object[]} addresses - a list of address objects
      * @returns {string|null} a thread ID
