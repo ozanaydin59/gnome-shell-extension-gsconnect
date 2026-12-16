@@ -147,7 +147,7 @@ msgstr "Mesaj Gönder"
 
 #: data/ui/messaging-conversation.ui:92 src/shell/notification.js:88
 msgid "Type a message"
-msgstr "Bir Mesaj Yaz"
+msgstr "Bir mesaj yazın"
 
 #: data/ui/messaging-conversation.ui:99
 msgid "Message Entry"
@@ -187,9 +187,10 @@ msgid "Touchpad.\n"
 "Left, middle, right button, and wheel scrolls."
 msgstr "Dokunmatik yüzey.\n"
 "Fare imlecini hareket ettirmek için bu alanda sürükleyin.\n"
-"Fare imlecini bi yerden bi yere sürüklemek için uzun basın.\n\n"
-"Eşleştirilmiş cihaza basit bir tıklama gönderilecektir.\n"
-"Sol, orta, sağ düğme ve imleç kaydırmaları."
+"Sürükleyip bırakmak için uzun basın.\n"
+"\n"
+"Basit tıklamalar eşleştirilmiş cihaza gönderilir.\n"
+"Sol, orta, sağ düğme ve tekerlek kaydırma desteklenir."
 
 #: data/ui/preferences-command-editor.ui:14
 msgid "Edit Command"
@@ -222,7 +223,7 @@ msgstr "Masaüstü"
 
 #: data/ui/preferences-device-panel.ui:102
 msgid "Clipboard Sync"
-msgstr "Pano Eşleşmesi"
+msgstr "Pano Eşitleme"
 
 #: data/ui/preferences-device-panel.ui:168
 msgid "Media Players"
@@ -230,7 +231,7 @@ msgstr "Medya Oynatıcılar"
 
 #: data/ui/preferences-device-panel.ui:225
 msgid "Mouse & Keyboard"
-msgstr "Fare & Klavye"
+msgstr "Fare ve Klavye"
 
 #: data/ui/preferences-device-panel.ui:282
 msgid "Volume Control"
@@ -242,7 +243,7 @@ msgstr "Dosyalar"
 
 #: data/ui/preferences-device-panel.ui:390
 msgid "Receive Files"
-msgstr "Alınan Dosyalar"
+msgstr "Dosya Al"
 
 #: data/ui/preferences-device-panel.ui:449
 msgid "Save files to"
@@ -254,7 +255,7 @@ msgstr "Bağlantılar"
 
 #: data/ui/preferences-device-panel.ui:562
 msgid "Automatically open received URLs"
-msgstr ""
+msgstr "Alınan URL'leri otomatik aç"
 
 #: data/ui/preferences-device-panel.ui:623
 #: data/ui/preferences-device-panel.ui:2286
@@ -271,7 +272,7 @@ msgstr "Düşük Batarya Bildirimi"
 
 #: data/ui/preferences-device-panel.ui:765
 msgid "Charged Up to Custom Level Notification"
-msgstr ""
+msgstr "Özel Seviye Şarj Bildirimi"
 
 #: data/ui/preferences-device-panel.ui:845
 msgid "Fully Charged Notification"
@@ -354,7 +355,7 @@ msgstr "Telefon"
 
 #: data/ui/preferences-device-panel.ui:1874
 msgid "Action Shortcuts"
-msgstr "Kısayol Eylemleri"
+msgstr "Eylem Kısayolları"
 
 #: data/ui/preferences-device-panel.ui:1890
 msgid "Reset All…"
@@ -386,7 +387,7 @@ msgstr "Eski SMS Desteği"
 
 #: data/ui/preferences-device-panel.ui:2181
 msgid "SFTP Automount"
-msgstr "SFTP Otomatik Bağla"
+msgstr "SFTP Otomatik Bağlama"
 
 #: data/ui/preferences-device-panel.ui:2236
 #: data/ui/preferences-device-panel.ui:2562
@@ -413,7 +414,7 @@ msgstr "Cihaz eşleşmemiş"
 
 #: data/ui/preferences-device-panel.ui:2671
 msgid "You may configure this device before pairing"
-msgstr "Eşleşmeden önce cihazı yapılandır"
+msgstr "Eşleştirmeden önce bu cihazı yapılandırabilirsiniz"
 
 #. TRANSLATORS: View the TLS Certificate fingerprint
 #: data/ui/preferences-device-panel.ui:2711 src/preferences/device.js:391
@@ -439,19 +440,19 @@ msgstr "Cihazdan"
 #: data/ui/preferences-device-panel.ui:2752
 #: data/ui/preferences-device-panel.ui:2785
 msgid "Nothing"
-msgstr "Hiç Biri"
+msgstr "Değiştirme"
 
 #. TRANSLATORS: Restore the system volume
 #: data/ui/preferences-device-panel.ui:2759
 #: data/ui/preferences-device-panel.ui:2792
 msgid "Restore"
-msgstr "Geri yükle"
+msgstr "Geri Yükle"
 
 #. TRANSLATORS: Lower the system volume
 #: data/ui/preferences-device-panel.ui:2766
 #: data/ui/preferences-device-panel.ui:2799
 msgid "Lower"
-msgstr "Düşük"
+msgstr "Kıs"
 
 #. TRANSLATORS: Mute the system volume
 #. TRANSLATORS: Silence the actively ringing call
@@ -459,7 +460,7 @@ msgstr "Düşük"
 #: data/ui/preferences-device-panel.ui:2806
 #: src/service/plugins/telephony.js:198
 msgid "Mute"
-msgstr "Sessiz"
+msgstr "Sessize Al"
 
 #: data/ui/preferences-shortcut-editor.ui:25
 msgid "Set"
@@ -468,7 +469,7 @@ msgstr "Ayarla"
 #. Keys for cancelling (␛) or resetting (␈) a shortcut
 #: data/ui/preferences-shortcut-editor.ui:80
 msgid "Press Esc to cancel or Backspace to reset the keyboard shortcut."
-msgstr "Klavye kısayolunu sıfırlamak için iptal, geri almak için ESC tuşuna bas."
+msgstr "İptal etmek için Esc, klavye kısayolunu sıfırlamak için Geri Al (Backspace) tuşuna basın."
 
 #: data/ui/preferences-window.ui:24
 msgid "Device Name"
@@ -476,7 +477,7 @@ msgstr "Cihaz Adı"
 
 #: data/ui/preferences-window.ui:61
 msgid "_Rename"
-msgstr "_Adlandır"
+msgstr "_Yeniden Adlandır"
 
 #: data/ui/preferences-window.ui:98 data/ui/preferences-window.ui:112
 msgid "Refresh"
@@ -484,7 +485,7 @@ msgstr "Yenile"
 
 #: data/ui/preferences-window.ui:139 src/extension.js:113
 msgid "Mobile Settings"
-msgstr "Mobil Ayarları"
+msgstr "Mobil Ayarlar"
 
 #: data/ui/preferences-window.ui:166
 msgid "Service Menu"
@@ -520,11 +521,11 @@ msgstr "Tarayıcı Eklentileri"
 
 #: data/ui/preferences-window.ui:728
 msgid "Enable"
-msgstr "Etkin"
+msgstr "Etkinleştir"
 
 #: data/ui/preferences-window.ui:760
 msgid "This device is invisible to unpaired devices"
-msgstr "Bu cihaz eşleştirme yapılmayan cihazlara görünmez"
+msgstr "Bu cihaz, eşleştirilmemiş cihazlara görünmez"
 
 #: data/ui/preferences-window.ui:772 src/service/manager.js:177
 msgid "Discovery Disabled"
@@ -532,13 +533,15 @@ msgstr "Keşif Devre Dışı"
 
 #: data/ui/preferences-window.ui:826
 msgid "Retry"
-msgstr ""
+msgstr "Yeniden Dene"
 
 #: data/ui/preferences-window.ui:858
-msgid "The <tt>openssl</tt> command-line tool does not appear to be installed.\n"
+msgid "The &lt;tt&gt;openssl&lt;/tt&gt; command-line tool does not appear to be installed.\n"
 "Use your distro's package manager to install it.\n"
-"For more information, visit <a href=\"https://github.com/gsconnect/gnome-shell-extension-gsconnect/wiki/Error#openssl-not-found\">the GSConnect wiki</a>."
-msgstr ""
+"For more information, visit <a href=\"https://github.com/gsconnect/gnome-shell-extension-gsconnect/wiki/Error#openssl-not-found\">the GSConnect wiki&lt;/a&gt;."
+msgstr "&lt;tt&gt;openssl&lt;/tt&gt; komut satırı aracı kurulu görünmüyor.\n"
+"Kurmak için dağıtımınızın paket yöneticisini kullanın.\n"
+"Daha fazla bilgi için <a href=\"https://github.com/gsconnect/gnome-shell-extension-gsconnect/wiki/Error#openssl-not-found\">GSConnect vikisini&lt;/a&gt; ziyaret edin."
 
 #: data/ui/preferences-window.ui:874 src/service/init.js:361
 msgid "OpenSSL not found"
@@ -547,7 +550,7 @@ msgstr "OpenSSL bulunamadı"
 #. TRANSLATORS: Open a dialog to connect to an IP or Bluez device
 #: data/ui/preferences-window.ui:923
 msgid "Add device by IP…"
-msgstr ""
+msgstr "IP ile cihaz ekle…"
 
 #: data/ui/preferences-window.ui:928
 msgid "Display Mode"
@@ -591,7 +594,7 @@ msgstr "Cihaz Listesi"
 
 #: data/ui/service-error-dialog.ui:39 data/ui/service-error-dialog.ui:47
 msgid "Report"
-msgstr "Rapor"
+msgstr "Bildir"
 
 #: data/ui/service-error-dialog.ui:79
 msgid "Something’s gone wrong"
@@ -613,7 +616,7 @@ msgstr "Teknik Ayrıntılar"
 #: src/service/ui/contacts.js:533
 #, python-format, javascript-format
 msgid "Send to %s"
-msgstr "Gönder %s"
+msgstr "Şuraya gönder: %s"
 
 #. TRANSLATORS: Top-level context menu item for GSConnect
 #: nautilus-extension/nautilus-gsconnect.py:195 webextension/gettext.js:33
@@ -647,8 +650,8 @@ msgstr "Devre dışı"
 #. Example: Enter a new shortcut to change Messaging
 #: src/preferences/keybindings.js:66
 #, javascript-format
-msgid "Enter a new shortcut to change <b>%s</b>"
-msgstr "Değiştirmek için yeni bir kısayol gir <b>%s</b>"
+msgid "Enter a new shortcut to change &lt;b&gt;%s&lt;/b&gt;"
+msgstr "&lt;b&gt;%s&lt;/b&gt; kısayolunu değiştirmek için yeni bir kısayol girin"
 
 #. TRANSLATORS: When a keyboard shortcut is unavailable
 #. Example: [Ctrl]+[S] is already being used
@@ -666,7 +669,8 @@ msgstr "GNOME için eksiksiz bir KDE Connect uygulaması"
 msgid "translator-credits"
 msgstr "Serdar Sağlam <teknomobil@yandex.com>\n"
 "Orhan Engin Okay <orhanenginokay@hotmail.com>\n"
-"A. Burak Tektaş <abtektas@gmail.com>"
+"A. Burak Tektaş <abtektas@gmail.com>\n"
+"Ozan Aydın <iletisim@ozanaydin.com.tr>"
 
 #: src/preferences/service.js:415
 msgid "Debug messages are being logged. Take any steps necessary to reproduce a problem then review the log."
@@ -678,13 +682,13 @@ msgstr "Günlüğü Gözden Geçir"
 
 #: src/preferences/service.js:443
 msgid "Invalid Device Name"
-msgstr ""
+msgstr "Geçersiz Cihaz Adı"
 
 #. TRANSLATOR: %s is a list of forbidden characters
 #: src/preferences/service.js:445
 #, javascript-format
 msgid "Device name must not contain any of %s and have a length of 1-32 characters"
-msgstr ""
+msgstr "Cihaz adı %s karakterlerinden hiçbirini içermemeli ve 1-32 karakter uzunluğunda olmalıdır"
 
 #: src/preferences/service.js:516
 msgid "Laptop"
@@ -721,11 +725,11 @@ msgstr "Hizmet bekleniyor…"
 #. Notify the user
 #: src/service/daemon.js:103
 msgid "Settings Migrated"
-msgstr ""
+msgstr "Ayarlar Aktarıldı"
 
 #: src/service/daemon.js:104
 msgid "GSConnect has updated to support changes to the KDE Connect protocol. Some devices may need to be re-paired."
-msgstr ""
+msgstr "GSConnect, KDE Connect protokolündeki değişiklikleri destekleyecek şekilde güncellendi. Bazı cihazları yeniden eşleştirmeniz gerekebilir."
 
 #: src/service/daemon.js:246
 msgid "Click for help troubleshooting"
@@ -742,7 +746,7 @@ msgstr "Numarayı Çevir"
 #: src/service/daemon.js:370 src/service/daemon.js:568
 #: src/service/plugins/share.js:31
 msgid "Share File"
-msgstr "Dosya Paylaşımı"
+msgstr "Dosya Paylaş"
 
 #: src/service/daemon.js:421
 msgid "List available devices"
@@ -758,7 +762,7 @@ msgstr "Hedef Cihaz"
 
 #: src/service/daemon.js:448
 msgid "Target Device Name"
-msgstr ""
+msgstr "Hedef Cihaz Adı"
 
 #: src/service/daemon.js:490
 msgid "Message Body"
@@ -806,13 +810,13 @@ msgstr "Metni Paylaş"
 
 #: src/service/daemon.js:598
 msgid "Show release version"
-msgstr "Sürüm versiyonunu göster"
+msgstr "Sürüm bilgisini göster"
 
 #. TRANSLATORS: Bluetooth address for remote device
 #: src/service/device.js:195
 #, javascript-format
 msgid "Bluetooth device at %s"
-msgstr "Bluetooth cihazı %s"
+msgstr "Bluetooth cihazı: %s"
 
 #. TRANSLATORS: Label for TLS connection verification key
 #.
@@ -828,7 +832,7 @@ msgstr "Doğrulama anahtarı: %s"
 #: src/service/device.js:862
 #, javascript-format
 msgid "Pair Request from %s"
-msgstr "%s tarafından Gelen Eşleşme İsteği"
+msgstr "%s cihazından eşleştirme isteği"
 
 #: src/service/device.js:869
 msgid "Reject"
@@ -842,11 +846,11 @@ msgstr "Kabul et"
 #: src/service/device.js:960
 #, javascript-format
 msgid "Failed to pair with %s"
-msgstr ""
+msgstr "%s ile eşleştirilemedi"
 
 #: src/service/device.js:961
 msgid "Device clocks are out of sync"
-msgstr ""
+msgstr "Cihaz saatleri uyuşmuyor"
 
 #: src/service/manager.js:178
 msgid "Discovery has been disabled due to the number of devices on this network."
@@ -858,7 +862,7 @@ msgstr "Bağlantı noktası zaten kullanılıyor"
 
 #: src/service/plugins/battery.js:16
 msgid "Exchange battery information"
-msgstr ""
+msgstr "Batarya bilgilerini paylaş"
 
 #. TRANSLATORS: eg. Google Pixel: Battery is full
 #: src/service/plugins/battery.js:256
@@ -876,13 +880,13 @@ msgstr "Şarj Oldu"
 #: src/service/plugins/battery.js:285
 #, javascript-format
 msgid "%s: Battery has reached custom charge level"
-msgstr ""
+msgstr "%s: Batarya belirlenen şarj seviyesine ulaştı"
 
 #. TRANSLATORS: when the battery has reached custom charge level
 #: src/service/plugins/battery.js:287
 #, javascript-format
 msgid "%d%% Charged"
-msgstr ""
+msgstr "%d%% Şarj Oldu"
 
 #. TRANSLATORS: eg. Google Pixel: Battery is low
 #: src/service/plugins/battery.js:314
@@ -902,7 +906,7 @@ msgstr "Pano"
 
 #: src/service/plugins/clipboard.js:13
 msgid "Share the clipboard content"
-msgstr ""
+msgstr "Pano içeriğini paylaş"
 
 #: src/service/plugins/clipboard.js:25
 msgid "Clipboard Push"
@@ -914,7 +918,7 @@ msgstr "Panodan Al"
 
 #: src/service/plugins/contacts.js:29
 msgid "Access contacts of the paired device"
-msgstr ""
+msgstr "Eşleştirilmiş cihazın kişilerine eriş"
 
 #. Ensure we have a sender
 #. TRANSLATORS: No name or phone number
@@ -931,7 +935,7 @@ msgstr "Telefonumu Bul"
 
 #: src/service/plugins/findmyphone.js:16
 msgid "Ring your paired device"
-msgstr ""
+msgstr "Eşleştirilmiş cihazı çaldır"
 
 #: src/service/plugins/mousepad.js:14
 msgid "Mousepad"
@@ -939,7 +943,7 @@ msgstr "Fare Desteği"
 
 #: src/service/plugins/mousepad.js:15
 msgid "Enables the paired device to act as a remote mouse and keyboard"
-msgstr ""
+msgstr "Eşleştirilmiş cihazın uzak fare ve klavye olarak kullanılmasını sağlar"
 
 #: src/service/plugins/mousepad.js:29 src/service/ui/mousepad.js:107
 msgid "Remote Input"
@@ -951,7 +955,7 @@ msgstr "MPRIS"
 
 #: src/service/plugins/mpris.js:19
 msgid "Bidirectional remote media playback control"
-msgstr ""
+msgstr "Çift yönlü uzak medya oynatma denetimi"
 
 #: src/service/plugins/mpris.js:330
 msgid "Unknown"
@@ -959,7 +963,7 @@ msgstr "Bilinmeyen"
 
 #: src/service/plugins/notification.js:19
 msgid "Share notifications with the paired device"
-msgstr ""
+msgstr "Bildirimleri eşleştirilmiş cihazla paylaş"
 
 #: src/service/plugins/notification.js:33
 msgid "Cancel Notification"
@@ -979,7 +983,7 @@ msgstr "Bildirimi Etkinleştir"
 
 #: src/service/plugins/ping.js:14
 msgid "Send and receive pings"
-msgstr ""
+msgstr "Yoklama (ping) gönder ve al"
 
 #. TRANSLATORS: An optional message accompanying a ping, rarely if ever used
 #. eg. Ping: A message sent with ping
@@ -994,7 +998,7 @@ msgstr "Sunum"
 
 #: src/service/plugins/presenter.js:13
 msgid "Use the paired device as a presenter"
-msgstr ""
+msgstr "Eşleştirilmiş cihazı sunum kumandası olarak kullan"
 
 #: src/service/plugins/runcommand.js:13
 msgid "Run Commands"
@@ -1002,7 +1006,7 @@ msgstr "Komutları Çalıştır"
 
 #: src/service/plugins/runcommand.js:15
 msgid "Run commands on your paired device or let the device run predefined commands on this PC"
-msgstr ""
+msgstr "Eşleştirilmiş cihazda komut çalıştır veya cihazın bu bilgisayarda ön tanımlı komutları çalıştırmasına izin ver"
 
 #: src/service/plugins/sftp.js:15
 msgid "SFTP"
@@ -1010,7 +1014,7 @@ msgstr "SFTP"
 
 #: src/service/plugins/sftp.js:17
 msgid "Browse the paired device filesystem"
-msgstr ""
+msgstr "Eşleştirilmiş cihazın dosya sistemine göz at"
 
 #: src/service/plugins/sftp.js:22
 msgid "Mount"
@@ -1031,7 +1035,7 @@ msgstr "Paylaş"
 
 #: src/service/plugins/share.js:18
 msgid "Share files and URLs between devices"
-msgstr ""
+msgstr "Cihazlar arasında dosya ve bağlantı paylaş"
 
 #: src/service/plugins/share.js:148 src/service/plugins/share.js:227
 #: src/service/plugins/share.js:337
@@ -1046,13 +1050,13 @@ msgstr "%s dosya yükleme iznine sahip değil"
 
 #: src/service/plugins/share.js:172 src/service/plugins/share.js:307
 msgid "Transferring File"
-msgstr "Dosya Aktarımı"
+msgstr "Dosya Aktarılıyor"
 
 #. TRANSLATORS: eg. Receiving 'book.pdf' from Google Pixel
 #: src/service/plugins/share.js:174
 #, javascript-format
 msgid "Receiving “%s” from %s"
-msgstr "Alınıyor “%s” kaynak %s"
+msgstr "“%s” dosyası %s cihazından alınıyor"
 
 #: src/service/plugins/share.js:193 src/service/plugins/share.js:327
 msgid "Transfer Successful"
@@ -1062,7 +1066,7 @@ msgstr "Aktarım Başarılı"
 #: src/service/plugins/share.js:195
 #, javascript-format
 msgid "Received “%s” from %s"
-msgstr "Alınan “%s” kaynak %s"
+msgstr "“%s” dosyası %s cihazından alındı"
 
 #: src/service/plugins/share.js:205
 msgid "Show File Location"
@@ -1076,36 +1080,36 @@ msgstr "Dosyayı Aç"
 #: src/service/plugins/share.js:229
 #, javascript-format
 msgid "Failed to receive “%s” from %s"
-msgstr "Alım başarısız “%s” kaynak %s"
+msgstr "“%s” dosyası %s cihazından alınamadı"
 
 #: src/service/plugins/share.js:259
 #, javascript-format
 msgid "Text Shared By %s"
-msgstr "Paylaşılan Metin %s"
+msgstr "%s Tarafından Paylaşılan Metin"
 
 #. TRANSLATORS: eg. Sending 'book.pdf' to Google Pixel
 #: src/service/plugins/share.js:309
 #, javascript-format
 msgid "Sending “%s” to %s"
-msgstr "Gönderiliyor “%s” hedef %s"
+msgstr "“%s” dosyası %s cihazına gönderiliyor"
 
 #. TRANSLATORS: eg. Sent "book.pdf" to Google Pixel
 #: src/service/plugins/share.js:329
 #, javascript-format
 msgid "Sent “%s” to %s"
-msgstr "Gönderildi “%s” hedef %s"
+msgstr "“%s” dosyası %s cihazına gönderildi"
 
 #. TRANSLATORS: eg. Failed to send "book.pdf" to Google Pixel
 #: src/service/plugins/share.js:339
 #, javascript-format
 msgid "Failed to send “%s” to %s"
-msgstr "Gönderilemedi “%s” hedef %s"
+msgstr "“%s” dosyası %s cihazına gönderilemedi"
 
 #. TRANSLATORS: eg. Send files to Google Pixel
 #: src/service/plugins/share.js:397
 #, javascript-format
 msgid "Send files to %s"
-msgstr "Dosyaları gönder %s"
+msgstr "%s cihazına dosya gönder"
 
 #. TRANSLATORS: Mark the file to be opened once completed
 #: src/service/plugins/share.js:401
@@ -1116,7 +1120,7 @@ msgstr "Tamamlandığında aç"
 #: src/service/plugins/share.js:440
 #, javascript-format
 msgid "Send a link to %s"
-msgstr "Bağlantı gönder %s"
+msgstr "%s cihazına bağlantı gönder"
 
 #: src/service/plugins/sms.js:16
 msgid "SMS"
@@ -1124,7 +1128,7 @@ msgstr "SMS"
 
 #: src/service/plugins/sms.js:17
 msgid "Send and read SMS of the paired device and be notified of new SMS"
-msgstr ""
+msgstr "Eşleştirilmiş cihazdan SMS gönder, oku ve yeni SMS bildirimlerini al"
 
 #: src/service/plugins/sms.js:38
 msgid "New SMS (URI)"
@@ -1144,7 +1148,7 @@ msgstr "Sistem Sesi"
 
 #: src/service/plugins/systemvolume.js:15
 msgid "Enable the paired device to control the system volume"
-msgstr ""
+msgstr "Eşleştirilmiş cihazın sistem sesini kontrol etmesine izin ver"
 
 #: src/service/plugins/systemvolume.js:59
 msgid "PulseAudio not found"
@@ -1152,12 +1156,12 @@ msgstr "PulseAudio bulunamadı"
 
 #: src/service/plugins/telephony.js:17
 msgid "Be notified about calls and adjust system volume during ringing/ongoing calls"
-msgstr ""
+msgstr "Çağrı bildirimlerini al ve çalan/devam eden çağrılarda sistem sesini ayarla"
 
 #. TRANSLATORS: Silence the actively ringing call
 #: src/service/plugins/telephony.js:29
 msgid "Mute Call"
-msgstr "Sesi Kapat"
+msgstr "Çağrıyı Sessize Al"
 
 #. TRANSLATORS: The phone is ringing
 #: src/service/plugins/telephony.js:194
@@ -1192,7 +1196,7 @@ msgstr "Ev"
 #. TRANSLATORS: Less than a minute ago
 #: src/service/ui/messaging.js:105 src/service/ui/messaging.js:146
 msgid "Just now"
-msgstr "Hemen şimdi"
+msgstr "Az önce"
 
 #. TRANSLATORS: Yesterday, but less than 24 hours (eg. Yesterday · 11:29 PM)
 #: src/service/ui/messaging.js:114
@@ -1209,7 +1213,7 @@ msgstr[1] "%d dakika"
 
 #: src/service/ui/messaging.js:407
 msgid "Not available"
-msgstr "Müsait Değil"
+msgstr "Kullanılamıyor"
 
 #: src/service/ui/messaging.js:764
 msgid "Group Message"
@@ -1225,8 +1229,8 @@ msgstr "Sen: %s"
 #, javascript-format
 msgid "And %d other contact"
 msgid_plural "And %d others"
-msgstr[0] "Ve %d başka kişi"
-msgstr[1] "Ve %d başkaları"
+msgstr[0] "Ve %d kişi daha"
+msgstr[1] "Ve %d kişi daha"
 
 #. TRANSLATORS: Displayed when the remote keyboard is not ready to accept input
 #: src/service/ui/mousepad.js:115
@@ -1239,7 +1243,7 @@ msgstr "%s üzerindeki uzak klavye etkin değil"
 #: src/shell/device.js:124
 #, javascript-format
 msgid "%d%% (Estimating…)"
-msgstr "%d%% (Tahmini…)"
+msgstr "%d%% (Hesaplanıyor…)"
 
 #. TRANSLATORS: Estimated time until battery is charged
 #. EXAMPLE: 42% (1:15 Until Full)
@@ -1267,7 +1271,7 @@ msgstr "GSConnect ile bağlantıları doğrudan tarayıcı veya SMS ile paylaş.
 #. TRANSLATORS: WebExtension can't connect to GSConnect
 #: webextension/gettext.js:35
 msgid "Service Unavailable"
-msgstr "Servis Mevcut Değil"
+msgstr "Hizmet Kullanılamıyor"
 
 #. TRANSLATORS: Open URL with the device's browser
 #: webextension/gettext.js:39
